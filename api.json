@@ -1,0 +1,72 @@
+{
+  "name": "自用JS点播接口(GitHub)",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "js_360ys",
+      "name": "360影视 | 官",
+      "type": 3,
+      "api": "https://你的用户名.github.io/仓库名/js/drpymin2.js",
+      "ext": "https://你的用户名.github.io/仓库名/js/360ys.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "playerType": 0
+    },
+    {
+      "key": "js_a8yy",
+      "name": "A8音乐 | 音频",
+      "type": 3,
+      "api": "https://你的用户名.github.io/仓库名/js/drpymin2.js",
+      "ext": "https://你的用户名.github.io/仓库名/js/a8yy.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "playerType": 0
+    },
+    {
+      "key": "js_bkts",
+      "name": "博看听书 | 有声",
+      "type": 3,
+      "api": "https://你的用户名.github.io/仓库名/js/drpymin2.js",
+      "ext": "https://你的用户名.github.io/仓库名/js/bkts.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "playerType": 0
+    },
+    {
+      "key": "js_qtfm",
+      "name": "蜻蜓FM | 电台",
+      "type": 3,
+      "api": "https://你的用户名.github.io/仓库名/js/drpymin2.js",
+      "ext": "https://你的用户名.github.io/仓库名/js/qtfm.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "playerType": 0
+    },
+    {
+      "key": "js_djyy",
+      "name": "DJ音乐 | 音频",
+      "type": 3,
+      "api": "https://你的用户名.github.io/仓库名/js/drpymin2.js",
+      "ext": "https://你的用户名.github.io/仓库名/js/djyy.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "playerType": 0
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou", "pptv", "mgtv", "wasu", "bilibili"],
+  "ijk": [
+    { "group": "软解码", "options": [{ "category": 4, "name": "软解码", "value": "2" }] },
+    { "group": "IJKPlayer", "options": [{ "category": 1, "name": "开启", "value": "1" }, { "category": 1, "name": "关闭", "value": "0" }] }
+  ],
+  "doh": [],
+  "rules": [],
+  "ads": [],
+  "hosts": []
+}
